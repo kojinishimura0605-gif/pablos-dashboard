@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>つくりおき　経過年月別の売上とLTV（202611月度）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1220);--card:light-dark(#F8F8FB,#171c2e);--ink:light-dark(#111,#eef0f6);--label:light-dark(#5c5c63,#a9aec0);
+--line:light-dark(#dedee5,#2c3350);--grid:light-dark(#ececf1,#232a42);--c:light-dark(#0017C1,#7f9cff);--band:light-dark(#E8F1FE,#18213f);--neg:light-dark(#CE0000,#ff7b7b);
+--s1:#3460FB;--s2:#A58000}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP","Meiryo UI","Meiryo",sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:28px 20px 48px}
+header{background:var(--c);color:#fff} header div{max-width:1240px;margin:auto;padding:26px 20px 22px}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:0 0 8px} header p{margin:0;font-size:14px;opacity:.9}
+h2{font-size:20px;margin:36px 0 12px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:20px}
+.kpi{background:var(--card);border-radius:10px;padding:14px 16px} .kpi b{display:block;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--label)} .kpi em{font-style:normal;font-size:13px;color:var(--c);font-weight:700}
+.lead{font-size:17px;margin:18px 0 0;max-width:70em}
+.card{background:var(--card);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px} .two h2{margin-top:0}
+.note{font-size:13px;color:var(--label)} .lg{font-size:13px;display:flex;gap:16px;flex-wrap:wrap;margin-bottom:2px} .lg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+svg{display:block;width:100%;height:260px} .tick{font-size:11px;fill:var(--label)} .yl{font-size:12px;fill:var(--ink);font-weight:700} .el{font-size:12px;font-weight:700;fill:var(--ink)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px} th,td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{background:var(--band);font-weight:700;position:sticky;top:0;z-index:1} td:first-child,th:first-child,td.t,th.t{text-align:left}
+td:first-child,th:first-child{position:sticky;left:0;background:var(--card)} th:first-child{background:var(--band);z-index:2}
+th.g{border-left:2px solid var(--line)} td.g{border-left:2px solid var(--line)}
+tr.ys td{background:var(--band);font-weight:700;text-align:left} .neg{color:var(--neg)} .last td{font-weight:700}
+.scroll{overflow-x:auto} .tall{max-height:640px;overflow:auto}
+#tip{position:fixed;pointer-events:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;box-shadow:0 3px 10px rgba(0,0,0,.18);display:none;z-index:9;line-height:1.5}
+ul{margin:6px 0 0;padding-left:1.2em} li{margin:3px 0}
+td.t{white-space:normal;min-width:7em}
+.eq{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:15px;overflow-x:auto} .eq b{color:var(--c)} a{color:var(--c)}
+@media(max-width:600px){table{font-size:13px} main{padding:20px 14px 40px}}
+@media print{.tall{max-height:none}}
+</style></head><body>
+<header><div><h1>つくりおき　経過年月別の売上とLTV</h1>
+<p>202611月度／2022/4〜2026/11の56か月（2022/4を経過1か月目）／社外アイデア企画室</p></div></header>
+<main>
+<p style="margin:0 0 4px;font-size:13px"><a href="./">← 配布ページへ戻る</a></p>
+<p class="lead">月次売上は、経過1か月目（2022/4）の<b>229万円</b>から、経過56か月目（2026/11）の<b>2.74億円</b>まで伸びました。
+LTVは、記録のある最初の月（2023/2）の<b>44,994円</b>から<b>110,287円</b>になり、2.45倍です。
+定期稼働数は<b>125件</b>から<b>11,715件</b>になりました。</p>
+<div class="kpis">
+<div class="kpi"><span>最新の月次売上（2026/11・出荷ベース）</span><b>2.74億円</b><span>年計売上（直近12か月）27.54億円</span></div>
+<div class="kpi"><span>最新のLTV（12か月窓・受注ベース）</span><b>110,287円</b><em>前月比 +2,195円（+2.0%）</em></div>
+<div class="kpi"><span>定期稼働数（2026/11）</span><b>11,715件</b><span>前月比 ▲47件／新規 1,311件・解約 1,475件</span></div>
+<div class="kpi"><span>解約率（2026/11）</span><b>12.6%</b><span>初月継続率 87.4%／購入単価 7,607円</span></div>
+</div>
+
+<h2>月次売上の推移</h2>
+<div class="card"><svg id="cs" role="img" aria-label="経過月ごとの月次売上の棒グラフ"></svg>
+<div class="note">棒＝月次売上（売上管理シート「売上高」・出荷ベース）。帯は経過年（12か月ごと）。</div></div>
+<h2>LTVの推移</h2>
+<div class="card"><svg id="cl" role="img" aria-label="経過月ごとのLTVの折れ線グラフ"></svg>
+<div class="note">LTV＝LTVシートの値（受注ベース・12か月窓）。窓の終わりの月に置いています（例：2025/12〜2026/11の窓 → 2026/11）。2023/2より前は記録がありません。</div></div>
+<div class="two">
+<div><h2>定期稼働数の推移</h2>
+<div class="card"><svg id="ca" role="img" aria-label="経過月ごとの定期稼働数の棒グラフ"></svg><div class="note">売上管理シート「定期稼働数」（件）。</div></div></div>
+<div><h2>新規申込数と解約数</h2>
+<div class="card"><div class="lg"><span><i style="background:var(--s1)"></i>新規申込数</span><span><i style="background:var(--s2)"></i>解約数</span></div>
+<svg id="cn" role="img" aria-label="経過月ごとの新規申込数と解約数の折れ線グラフ"></svg><div class="note">売上管理シート「新規申込数」「解約数」（件）。</div></div></div>
+</div>
+<div class="two">
+<div><h2>解約率の推移</h2>
+<div class="card"><svg id="cr" role="img" aria-label="経過月ごとの解約率の折れ線グラフ"></svg><div class="note">解約率＝解約数÷定期稼働数（売上管理シートの値）。初月継続率は各月とも「1−解約率」です。</div></div></div>
+<div><h2>購入単価の推移</h2>
+<div class="card"><svg id="cu" role="img" aria-label="経過月ごとの購入単価の折れ線グラフ"></svg><div class="note">売上管理シート「購入単価」（円・シート上は決済ベースの欄）。</div></div></div>
+</div>
+
+<h2>経過年ごとのまとめ</h2>
+<div class="card scroll"><table id="ty"></table>
+<div class="note">月平均売上の前年比は、ひとつ前の経過年の同じ月どうしの平均と比べています（5年目は8か月なので、4年目の同じ8か月＝2025/4〜2025/11と比較）。LTV前年同月比は、年末の月のLTVを12か月前の同じ月と比べた値です。月平均解約率＝その年の解約数の合計÷定期稼働数の合計で、定期稼働数で重みをつけた月次解約率の平均です（年間の解約率ではありません）。</div></div>
+
+<h2>月別の一覧</h2>
+<div class="card"><div class="scroll tall"><table id="tm"></table></div>
+<div class="note">前月比の▲は減少。年計売上＝その月までの12か月の月次売上の合計（12か月目以降）。表は横にスクロールできます。</div></div>
+
+
+<h2>売上の基本式で見る：母数と①〜⑤の推定（フェルミ推定）</h2>
+<div class="card">
+<p style="margin-top:0">売上は、7つの要素の掛け算として分けて見ることができます（森岡毅・今西聖貴『確率思考の戦略論』の売上の基本要素にならった分け方です）。</p>
+<div class="eq">売上 ＝ 母数 × ①認知率 × ②配荷率 × ③過去購入率 × ④エボークトセットに入る率 × ⑤1年間に購入する率 × ⑥年間購入回数 × ⑦平均購入金額</div>
+<ul style="font-size:14.5px;margin-bottom:10px">
+<li><b>エボークトセット</b>：買うときに候補として思い浮かぶ選択肢の集まり。④は、一度買ったことがある方のうち、今も候補に入っている方の割合です。</li>
+<li><b>NBDモデル（負の二項分布）</b>：購入回数のばらつきを表す統計モデル。1回以上買った方の回数の分布に当てはめると、その年に1回も買わなかった方の割合（0回の層）を推計でき、そこから⑤を求めます。</li>
+<li><b>フェルミ推定</b>：わかっている数字と仮の置き方を組み合わせて、測っていない数字を概算する方法です。</li>
+</ul>
+<p>年間購入者数（母数×①〜⑤の結果）と⑥⑦は実際の数字があります。①〜⑤の一つひとつの率は測っていないため、<b>流れの途中で実際に数えられる人数</b>と<b>購入回数の分布から逆算できる人数</b>に合うように置きました。⑤はNBDモデルから求め、母数の取り方に加えて、率で仮に置いたのは②と③の2つです。①と④はそこから逆算で決まります。1会員＝1世帯とみなしています。</p>
+<div class="scroll"><table><tr><th>つなぎ目</th><th>人数（世帯・件）</th><th class="t">どこから</th></tr>
+<tr><td>母数（働く母のいる子育て世帯）</td><td>7,188,000</td><td class="t">公的統計：児童のいる世帯のうち、母が「仕事あり」の世帯 718万8千世帯（厚生労働省 2024年 国民生活基礎調査 表6。母の仕事の有無がわかる世帯の80.9%）</td></tr>
+<tr><td>③のあと＝過去購入者数</td><td>49,127</td><td class="t">実測：新規申込数の累計（2022/4〜2026/11）。申し込み直した方を重ねて数えた延べ件数</td></tr>
+<tr><td>④のあと＝エボークトセットの人数</td><td>約3.5万</td><td class="t">逆算：年間購入者数 ÷ ⑤1年間に購入する率（約71%・NBDモデル）</td></tr>
+<tr><td>⑤のあと＝年間購入者数</td><td>24,960</td><td class="t">実測：2025/12/1〜2026/11/30に1回以上購入した人数（購入回数の分布の合計）</td></tr></table></div>
+<div class="eq">④ ＝ エボークトセットの人数 ÷ 過去購入者数 ＝ 35,190 ÷ 49,127 ≒ <b>約72%</b>（分母が延べ件数のため、下限の目安）<br>
+① ＝ 過去購入者数 ÷ （母数 × ② × ③） ＝ 49,127 ÷ （7,188,000 × 95% × 5%） ≒ <b>約14%</b></div>
+<h3 style="margin:14px 0 6px">推定した流れ（母数を100%として・推定の段階は概数）</h3>
+<div class="scroll"><table><tr><th>段階</th><th>世帯数</th><th>母数に占める割合</th><th class="t">置いた率</th></tr><tr><td>母数（働く母のいる子育て世帯）</td><td>7,188,000</td><td>100%</td><td class="t">公的統計（公表値）</td></tr><tr><td>①認知あり</td><td>約103万</td><td>約14%</td><td class="t">①約14%（逆算）</td></tr><tr><td>②購入可能（配送できる地域）</td><td>約98万</td><td>約14%</td><td class="t">②95%（仮置き）</td></tr><tr><td>③購入経験あり</td><td>49,127（延べ件数）</td><td>0.68%</td><td class="t">③5%（仮置き）</td></tr><tr><td>④エボークトセット</td><td>約3.5万</td><td>約0.49%</td><td class="t">④約72%（逆算・下限の目安）</td></tr><tr><td>⑤1年間に購入</td><td>24,960（実測）</td><td>0.35%</td><td class="t">⑤約71%（NBDモデル・参考値）</td></tr></table></div>
+<p class="note">⑥年間購入回数 14.98回と⑦平均購入金額 7,364円は、LTV（2025/12/1〜2026/11/30・受注ベース）の値です。上の段のカードにある年計売上（出荷ベース）や購入単価（2026年11月の単月・決済ベースの欄）とは基準と期間が違います。
+⑤のあとに⑥と⑦を掛けると 27.53億円で、LTVの売上合計（受注ベース）27.52億円と+0.04%の差です。この差は、年間購入者数が購入回数の分布では24,960人、LTVでは24,950人と10人違うことにあたります。⑥⑦は実績から求めた値のため、この一致は計算の確かめで、①〜④の推定が正しいことを示すものではありません。</p>
+</div>
+<div class="card"><h3 style="margin:0 0 6px">③の置き方で①がどう変わるか</h3>
+<p style="margin-top:0">①×③の積は実際の人数で決まっているため、③を高く置くほど①は低くなります。母数を「共働きで夫婦と子供から成る世帯」796万世帯（総務省 労働力調査 2024年）に替えた場合もあわせて示します。この区分は子供の年齢を限らないため、子育て世帯とは対象が少し違います。太字の行が上の流れで使った置き方です。</p>
+<div class="scroll"><table style="max-width:640px"><tr><th>③過去購入率（仮置き）</th><th>①認知率（母数719万世帯）</th><th>①認知率（母数796万世帯）</th></tr><tr><td>2%</td><td>約36%</td><td>約32%</td></tr><tr><td>3%</td><td>約24%</td><td>約22%</td></tr><tr class="last"><td>5%</td><td>約14%</td><td>約13%</td></tr><tr><td>7%</td><td>約10%</td><td>約9%</td></tr><tr><td>10%</td><td>約7%</td><td>約6%</td></tr></table></div>
+<p class="note">認知度調査で①を実際に測れば、③も決まり、この流れ全体が実数に置き換わります。</p></div>
+<div class="card" style="font-size:15px"><h3 style="margin:0 0 6px">この推定の置き方と限界</h3><ul>
+<li><b>母数</b>は「働く母のいる子育て世帯」と置きました。これまでの施策（保育園へのチラシ配布など）から子育て世帯を主な対象とみたもので、お客様の世帯構成は確かめていません。</li>
+<li><b>②配荷率95%</b>は仮の値です。2023年3月時点の会員一覧に47都道府県すべての会員がいることから高めに置きました。配送できない地域の世帯の割合がわかれば置き換えられます。</li>
+<li><b>③過去購入率5%</b>は仮の値です。週7,000円台の定期という価格帯から、知っていて買える世帯の20に1つと置きました。③を2〜10%で動かすと、①は約7〜36%の幅で動きます。</li>
+<li><b>過去購入者数</b>は新規申込数の累計（延べ件数）で、申し込み直した方を重ねて数えています。実際の人数はこれより少ないため、④は実際より低め（下限の目安）、①×③は実際より高めに出ています。</li>
+<li><b>⑤とエボークトセットの人数</b>は、NBDモデルから伸ばした参考値です。つくりおきの購入回数の分布にNBDモデルを当てはめると、年41〜60回の層が予測より多く、61回以上の層が予測より少ないなど、当てはまりは良くありません。幅をもって見てください。</li>
+</ul>
+<p class="note" style="margin-bottom:0">出典：<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa24/dl/02.pdf">厚生労働省「2024（令和6）年 国民生活基礎調査の概況」</a>／<a href="https://www.jil.go.jp/kokunai/blt/backnumber/2025/04/c_01.html">労働政策研究・研修機構「ビジネス・レーバー・トレンド」2025年4月号（総務省 労働力調査 2024年平均）</a></p></div>
+
+<h2>読むときの注意</h2>
+<div class="card" style="font-size:15px"><ul>
+<li><b>売上は出荷ベース、LTVは受注ベース、購入単価は決済ベースの欄の値です。</b>基準が違うので、金額どうしを直接比べたり足し引きしたりしていません。</li>
+<li><b>LTVは12か月の窓の値です。</b>月次売上（1か月の値）と並べるときは、12か月合計の年計売上もあわせて見てください。</li>
+<li><b>初月継続率は、シート上で各月とも「1−解約率」になっています。</b>名前は違いますが、解約率と同じ情報です。</li>
+<li><b>定期稼働数の前月差は、新規申込数−解約数と一致しない月があります（40/55か月）。</b>例：2026/11は前月比▲47件、新規−解約は▲164件です。定期稼働数を数える時点（月初・月末など）の定義を、貴社にご確認させてください。わかり次第、差の理由をお示しします。</li>
+<li><b>経過年は事業の年度とは別の区切りです。</b>2022/4から12か月ごとに区切っています。</li>
+<li>元データ：顧客分析_つくりおき_202612.xlsx（売上管理シート・LTVシート）。</li>
+</ul></div>
+</main>
+<div id="tip"></div>
+<script>
+{
+const D=[{"t":1,"y":1,"m":1,"ym":"2022/4","s":2291020,"yr":null,"l":null,"n":79,"a":125,"c":72,"cr":0.576,"f":0.424,"u":5118},{"t":2,"y":1,"m":2,"ym":"2022/5","s":2250560,"yr":null,"l":null,"n":91,"a":147,"c":69,"cr":0.469388,"f":0.530612,"u":5096},{"t":3,"y":1,"m":3,"ym":"2022/6","s":2489920,"yr":null,"l":null,"n":90,"a":161,"c":76,"cr":0.47205,"f":0.52795,"u":5178},{"t":4,"y":1,"m":4,"ym":"2022/7","s":2936200,"yr":null,"l":null,"n":66,"a":172,"c":55,"cr":0.319767,"f":0.680233,"u":5218},{"t":5,"y":1,"m":5,"ym":"2022/8","s":2916800,"yr":null,"l":null,"n":71,"a":182,"c":61,"cr":0.335165,"f":0.664835,"u":5214},{"t":6,"y":1,"m":6,"ym":"2022/9","s":3081820,"yr":null,"l":null,"n":72,"a":202,"c":52,"cr":0.257426,"f":0.742574,"u":5243},{"t":7,"y":1,"m":7,"ym":"2022/10","s":3814380,"yr":null,"l":null,"n":63,"a":217,"c":48,"cr":0.221198,"f":0.778802,"u":5245},{"t":8,"y":1,"m":8,"ym":"2022/11","s":3744180,"yr":null,"l":null,"n":82,"a":241,"c":58,"cr":0.240664,"f":0.759336,"u":5220},{"t":9,"y":1,"m":9,"ym":"2022/12","s":4003900,"yr":null,"l":null,"n":109,"a":309,"c":41,"cr":0.132686,"f":0.867314,"u":5054},{"t":10,"y":1,"m":10,"ym":"2023/1","s":4423140,"yr":null,"l":null,"n":134,"a":360,"c":83,"cr":0.230556,"f":0.769444,"u":5081},{"t":11,"y":1,"m":11,"ym":"2023/2","s":5385660,"yr":null,"l":44994.45,"n":110,"a":404,"c":66,"cr":0.163366,"f":0.836634,"u":5148},{"t":12,"y":1,"m":12,"ym":"2023/3","s":6462580,"yr":43800160,"l":42926.47,"n":240,"a":557,"c":87,"cr":0.156194,"f":0.843806,"u":5058},{"t":13,"y":2,"m":1,"ym":"2023/4","s":8632000,"yr":50141140,"l":43652.68,"n":205,"a":602,"c":160,"cr":0.265781,"f":0.734219,"u":5103},{"t":14,"y":2,"m":2,"ym":"2023/5","s":10733580,"yr":58624160,"l":44522.2,"n":235,"a":684,"c":153,"cr":0.223684,"f":0.776316,"u":5116},{"t":15,"y":2,"m":3,"ym":"2023/6","s":11420480,"yr":67554720,"l":47946.34,"n":226,"a":743,"c":161,"cr":0.216689,"f":0.783311,"u":5197},{"t":16,"y":2,"m":4,"ym":"2023/7","s":14136740,"yr":78755260,"l":46820.06,"n":386,"a":964,"c":171,"cr":0.177386,"f":0.822614,"u":5203},{"t":17,"y":2,"m":5,"ym":"2023/8","s":17678889,"yr":93517349,"l":49090.33,"n":433,"a":1189,"c":209,"cr":0.175778,"f":0.824222,"u":5874},{"t":18,"y":2,"m":6,"ym":"2023/9","s":24264576,"yr":114700105,"l":51135.47,"n":380,"a":1307,"c":261,"cr":0.199694,"f":0.800306,"u":6118},{"t":19,"y":2,"m":7,"ym":"2023/10","s":28012169,"yr":138897894,"l":53534.97,"n":364,"a":1445,"c":226,"cr":0.156401,"f":0.843599,"u":6379},{"t":20,"y":2,"m":8,"ym":"2023/11","s":28478674,"yr":163632388,"l":54223.56,"n":534,"a":1725,"c":249,"cr":0.144348,"f":0.855652,"u":6501},{"t":21,"y":2,"m":9,"ym":"2023/12","s":32814729,"yr":192443217,"l":54457.87,"n":466,"a":1905,"c":291,"cr":0.152756,"f":0.847244,"u":6539},{"t":22,"y":2,"m":10,"ym":"2024/1","s":35924999,"yr":223945076,"l":57165.19,"n":683,"a":2275,"c":325,"cr":0.142857,"f":0.857143,"u":6686},{"t":23,"y":2,"m":11,"ym":"2024/2","s":43178104,"yr":261737520,"l":59054.79,"n":632,"a":2506,"c":392,"cr":0.156425,"f":0.843575,"u":6693},{"t":24,"y":2,"m":12,"ym":"2024/3","s":55672562,"yr":310947502,"l":60538.57,"n":760,"a":2800,"c":433,"cr":0.154643,"f":0.845357,"u":6791},{"t":25,"y":3,"m":1,"ym":"2024/4","s":60951045,"yr":363266547,"l":63977.55,"n":843,"a":3321,"c":456,"cr":0.137308,"f":0.862692,"u":6876},{"t":26,"y":3,"m":2,"ym":"2024/5","s":60910984,"yr":413443951,"l":67716.78,"n":630,"a":3320,"c":523,"cr":0.15753,"f":0.84247,"u":6803},{"t":27,"y":3,"m":3,"ym":"2024/6","s":66991076,"yr":469014547,"l":71458.43,"n":535,"a":3410,"c":449,"cr":0.131672,"f":0.868328,"u":6753},{"t":28,"y":3,"m":4,"ym":"2024/7","s":67906423,"yr":522784230,"l":76343.23,"n":519,"a":3460,"c":481,"cr":0.139017,"f":0.860983,"u":6696.05},{"t":29,"y":3,"m":5,"ym":"2024/8","s":62280542,"yr":567385883,"l":76762.25,"n":853,"a":3859,"c":413,"cr":0.107023,"f":0.892977,"u":6691},{"t":30,"y":3,"m":6,"ym":"2024/9","s":81429732,"yr":624551039,"l":76645.07,"n":978,"a":4329,"c":537,"cr":0.124047,"f":0.875953,"u":6780},{"t":31,"y":3,"m":7,"ym":"2024/10","s":84885156,"yr":681424026,"l":78237.14,"n":1123,"a":4826,"c":626,"cr":0.129714,"f":0.870286,"u":6757},{"t":32,"y":3,"m":8,"ym":"2024/11","s":96267336,"yr":749212688,"l":78992.67,"n":1088,"a":5146,"c":761,"cr":0.147882,"f":0.852118,"u":7081},{"t":33,"y":3,"m":9,"ym":"2024/12","s":97310378,"yr":813708337,"l":80871.28,"n":826,"a":5190,"c":732,"cr":0.14104,"f":0.85896,"u":7096},{"t":34,"y":3,"m":10,"ym":"2025/1","s":81056332,"yr":858839670,"l":77021.22,"n":1835,"a":6293,"c":789,"cr":0.125377,"f":0.874623,"u":6886},{"t":35,"y":3,"m":11,"ym":"2025/2","s":117477847,"yr":933139413,"l":76812.26,"n":1551,"a":6687,"c":1171,"cr":0.175116,"f":0.824884,"u":6955},{"t":36,"y":3,"m":12,"ym":"2025/3","s":154572526,"yr":1032039377,"l":76339.88,"n":1730,"a":7166,"c":1364,"cr":0.190343,"f":0.809657,"u":7028},{"t":37,"y":4,"m":1,"ym":"2025/4","s":145365317,"yr":1116453649,"l":78571.56,"n":1475,"a":7468,"c":1273,"cr":0.170461,"f":0.829539,"u":7026},{"t":38,"y":4,"m":2,"ym":"2025/5","s":153616510,"yr":1209159175,"l":79884.35,"n":1420,"a":7731,"c":1245,"cr":0.16104,"f":0.83896,"u":7008},{"t":39,"y":4,"m":3,"ym":"2025/6","s":166712292,"yr":1308880391,"l":80854.83,"n":1330,"a":7953,"c":1205,"cr":0.151515,"f":0.848485,"u":7018.37},{"t":40,"y":4,"m":4,"ym":"2025/7","s":156702835,"yr":1397676803,"l":83056.52,"n":1482,"a":8297,"c":1245,"cr":0.150054,"f":0.849946,"u":6987},{"t":41,"y":4,"m":5,"ym":"2025/8","s":169097449,"yr":1504493710,"l":83640.0,"n":1259,"a":8438,"c":1216,"cr":0.14411,"f":0.85589,"u":6953},{"t":42,"y":4,"m":6,"ym":"2025/9","s":172099868,"yr":1595163846,"l":84925.93,"n":1474,"a":8801,"c":1270,"cr":0.144302,"f":0.855698,"u":6964},{"t":43,"y":4,"m":7,"ym":"2025/10","s":171714377,"yr":1681993067,"l":85890.76,"n":1616,"a":9219,"c":1316,"cr":0.142749,"f":0.857251,"u":7072},{"t":44,"y":4,"m":8,"ym":"2025/11","s":196470484,"yr":1782196215,"l":87928.46,"n":1295,"a":9306,"c":1332,"cr":0.143133,"f":0.856867,"u":7094},{"t":45,"y":4,"m":9,"ym":"2025/12","s":178765009,"yr":1863650846,"l":91478.25,"n":1063,"a":9382,"c":1099,"cr":0.117139,"f":0.882861,"u":7314},{"t":46,"y":4,"m":10,"ym":"2026/1","s":181361993,"yr":1963956507,"l":92625.64,"n":1590,"a":9907,"c":1201,"cr":0.121227,"f":0.878773,"u":6913},{"t":47,"y":4,"m":11,"ym":"2026/2","s":189743865,"yr":2036222525,"l":94550.59,"n":1346,"a":10136,"c":1222,"cr":0.12056,"f":0.87944,"u":7069},{"t":48,"y":4,"m":12,"ym":"2026/3","s":229606551,"yr":2111256550,"l":96938.28,"n":1618,"a":10451,"c":1444,"cr":0.138169,"f":0.861831,"u":7229},{"t":49,"y":5,"m":1,"ym":"2026/4","s":211011839,"yr":2176903072,"l":97670.15,"n":1828,"a":10796,"c":1650,"cr":0.152834,"f":0.847166,"u":7116},{"t":50,"y":5,"m":2,"ym":"2026/5","s":242620932,"yr":2265907494,"l":99302.67,"n":1731,"a":10754,"c":1937,"cr":0.180119,"f":0.819881,"u":7193},{"t":51,"y":5,"m":3,"ym":"2026/6","s":242645667,"yr":2341840869,"l":101418.74,"n":1579,"a":10754,"c":1731,"cr":0.160963,"f":0.839037,"u":7622},{"t":52,"y":5,"m":4,"ym":"2026/7","s":235069681,"yr":2420207715,"l":102992.38,"n":1763,"a":11205,"c":1454,"cr":0.129763,"f":0.870237,"u":7564},{"t":53,"y":5,"m":5,"ym":"2026/8","s":260365881,"yr":2511476147,"l":103841.7,"n":1754,"a":11521,"c":1565,"cr":0.135839,"f":0.864161,"u":7527},{"t":54,"y":5,"m":6,"ym":"2026/9","s":242045119,"yr":2581421398,"l":105870.49,"n":1646,"a":11739,"c":1541,"cr":0.131272,"f":0.868728,"u":7514},{"t":55,"y":5,"m":7,"ym":"2026/10","s":267229522,"yr":2676936543,"l":108092.76,"n":1525,"a":11762,"c":1642,"cr":0.139602,"f":0.860398,"u":7599},{"t":56,"y":5,"m":8,"ym":"2026/11","s":273918810,"yr":2754384869,"l":110287.31,"n":1311,"a":11715,"c":1475,"cr":0.125907,"f":0.874093,"u":7607}];
+const $=id=>document.getElementById(id), tip=$('tip');
+const yen=v=>v==null?'—':Math.round(v).toLocaleString('ja-JP');
+const per=v=>v==null?'—':(v*100).toFixed(1)+'%';
+const pct=(a,b,g)=>{const c=g?' g':'';if(a==null||b==null)return '<td class="'+c+'">—</td>';const p=(a/b-1)*100;return '<td class="'+(p<0?'neg'+c+'">▲'+Math.abs(p).toFixed(1):c+'">+'+p.toFixed(1))+'%</td>'};
+const lab=d=>d.y+'年目・'+d.m+'か月目';
+function chart(svg,S,kind,fmt,axis,zero){
+  const W=svg.clientWidth,H=260,L=58,R=S.length>1?92:72,T=26,B=30,n=D.length;
+  const all=S.flatMap(s=>D.filter(d=>d[s.k]!=null).map(d=>d[s.k])),mx=Math.max(...all),mn=zero?0:Math.min(...all);
+  const span=mx-mn||mx, st=[1,2,5,10].map(k=>k*10**Math.floor(Math.log10(span/4))).find(s=>span/s<=5);
+  const bot=Math.floor(mn/st)*st, top=Math.ceil(mx/st)*st;
+  const bw=(W-L-R)/n, X=t=>L+(t-.5)*bw, Y=v=>T+(1-(v-bot)/(top-bot))*(H-T-B);
+  let g='';
+  for(let y=1;y<=Math.ceil(n/12);y++){const a=L+(y-1)*12*bw,b=L+Math.min(y*12,n)*bw;
+    if(y%2)g+=`<rect x="${a}" y="${T}" width="${b-a}" height="${H-T-B}" fill="var(--band)"/>`;
+    g+=`<text x="${(a+b)/2}" y="${T-9}" class="yl" text-anchor="middle">${y}年目</text>`}
+  for(let v=bot;v<=top+1e-9;v+=st)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${L-6}" y="${Y(v)+4}" class="tick" text-anchor="end">${axis(v)}</text>`;
+  const every=W<560?24:12;
+  D.forEach(d=>{if(((d.t-1)%every===0&&X(n)-X(d.t)>44)||d.t===n)g+=`<text x="${X(d.t)}" y="${H-10}" class="tick" text-anchor="middle">${d.ym}</text>`});
+  const ends=[];
+  S.forEach(s=>{const pts=D.filter(d=>d[s.k]!=null);
+    if(kind==='bar')g+=pts.map(d=>`<rect x="${X(d.t)-bw*.36}" y="${Y(d[s.k])}" width="${bw*.72}" height="${Math.max(Y(bot)-Y(d[s.k]),0)}" rx="${Math.min(2,bw*.2)}" fill="${s.c}"/>`).join('');
+    else g+=`<path d="${pts.map((d,i)=>(i?'L':'M')+X(d.t)+','+Y(d[s.k])).join(' ')}" fill="none" stroke="${s.c}" stroke-width="2"/>`;
+    const e=pts[pts.length-1];ends.push({x:X(e.t),y:Y(e[s.k]),c:s.c,t:fmt(e[s.k])+(S.length>1?' '+s.n:'')})});
+  ends.sort((a,b)=>a.y-b.y);let ly=-99;
+  ends.forEach(e=>{const y=Math.max(e.y+4,ly+15,T+4);ly=y;
+    g+=`<circle cx="${e.x}" cy="${e.y}" r="4" fill="${e.c}" stroke="var(--bg)" stroke-width="2"/><text x="${e.x+8}" y="${y}" text-anchor="start" class="el">${e.t}</text>`});
+  g+=`<line id="${svg.id}x" x1="-9" x2="-9" y1="${T}" y2="${H-B}" stroke="var(--label)"/>`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g;
+  svg.onmousemove=ev=>{const r=svg.getBoundingClientRect(),t=Math.min(n,Math.max(1,Math.floor((ev.clientX-r.left-L)/bw)+1)),d=D[t-1];
+    const x=$(svg.id+'x');x.setAttribute('x1',X(t));x.setAttribute('x2',X(t));
+    tip.innerHTML=`<b>${d.ym}（${lab(d)}）</b><br>月次売上 ${yen(d.s)}円<br>LTV ${d.l==null?'記録なし':yen(d.l)+'円'}<br>定期稼働数 ${yen(d.a)}件<br>新規申込数 ${yen(d.n)}件／解約数 ${yen(d.c)}件<br>解約率 ${per(d.cr)}／初月継続率 ${per(d.f)}<br>購入単価 ${yen(d.u)}円`;
+    tip.style.display='block';tip.style.left=Math.min(ev.clientX+14,innerWidth-250)+'px';tip.style.top=(ev.clientY+14)+'px'};
+  svg.onmouseleave=()=>{tip.style.display='none';const x=$(svg.id+'x');x.setAttribute('x1',-9);x.setAttribute('x2',-9)};
+}
+const C='var(--c)', num=v=>v.toLocaleString('ja-JP');
+const draw=()=>{
+  chart($('cs'),[{k:'s',c:C}],'bar',v=>(v/1e8).toFixed(2)+'億円',v=>num(v/1e6)+'百万',1);
+  chart($('cl'),[{k:'l',c:C}],'line',v=>yen(v)+'円',v=>num(v/1e4)+'万',1);
+  chart($('ca'),[{k:'a',c:C}],'bar',v=>yen(v)+'件',num,1);
+  chart($('cn'),[{k:'n',c:'var(--s1)',n:'新規'},{k:'c',c:'var(--s2)',n:'解約'}],'line',v=>yen(v)+'件',num,1);
+  chart($('cr'),[{k:'cr',c:C}],'line',per,v=>Math.round(v*100)+'%',1);
+  chart($('cu'),[{k:'u',c:C}],'line',v=>yen(v)+'円',num,0)};
+const ro=new ResizeObserver(draw);['cs','cl','ca','cn','cr','cu'].forEach(id=>ro.observe($(id)));
+// 経過年ごと
+const Y=[];D.forEach(d=>{(Y[d.y-1]=Y[d.y-1]||[]).push(d)});
+const sum=(a,k)=>a.reduce((x,d)=>x+d[k],0);
+let h='<tr><th>経過年</th><th class="t">期間</th><th>月数</th><th>売上合計（円）</th><th>月平均売上（円）</th><th>前年比（同じ月どうし）</th><th>年末の月次売上（円）</th><th>年末のLTV（円）</th><th>LTV前年同月比</th>'
+ +'<th class="g">新規申込数（合計）</th><th>解約数（合計）</th><th>年末の定期稼働数</th><th>月平均解約率（稼働数で加重）</th><th>月平均初月継続率（同）</th><th>年末の購入単価（円）</th></tr>';
+Y.forEach((a,i)=>{const s=sum(a,'s'),av=s/a.length,e=a[a.length-1],ms=a.map(d=>d.m),p=Y[i-1]?Y[i-1].filter(d=>ms.includes(d.m)):null,pav=p?sum(p,'s')/p.length:null,pe=D[e.t-13]||null,cr=sum(a,'c')/sum(a,'a');
+  h+=`<tr${i===Y.length-1?' class="last"':''}><td>${i+1}年目</td><td class="t">${a[0].ym}〜${e.ym}</td><td>${a.length}</td><td>${yen(s)}</td><td>${yen(av)}</td>${pct(av,pav)}<td>${yen(e.s)}</td><td>${yen(e.l)}</td>${pct(e.l,pe&&pe.l)}`
+   +`<td class="g">${yen(sum(a,'n'))}</td><td>${yen(sum(a,'c'))}</td><td>${yen(e.a)}</td><td>${per(cr)}</td><td>${per(1-cr)}</td><td>${yen(e.u)}</td></tr>`});
+$('ty').innerHTML=h;
+// 月別
+h='<tr><th>経過年月</th><th>経過月</th><th class="t">年月</th><th>月次売上（円）</th><th>前月比</th><th>年計売上（円）</th><th>LTV（円）</th><th>LTV前月比</th>'
+ +'<th class="g">新規申込数</th><th>定期稼働数</th><th>解約数</th><th>解約率</th><th>初月継続率</th><th>購入単価（円）</th></tr>';
+D.forEach((d,i)=>{const p=D[i-1];if(d.m===1)h+=`<tr class="ys"><td>${d.y}年目（${d.ym}〜）</td><td colspan="13"></td></tr>`;
+  h+=`<tr${i===D.length-1?' class="last"':''}><td>${lab(d)}</td><td>${d.t}</td><td class="t">${d.ym}</td><td>${yen(d.s)}</td>${p?pct(d.s,p.s):'<td>—</td>'}<td>${yen(d.yr)}</td><td>${yen(d.l)}</td>${p?pct(d.l,p.l):'<td>—</td>'}`
+   +`<td class="g">${yen(d.n)}</td><td>${yen(d.a)}</td><td>${yen(d.c)}</td><td>${per(d.cr)}</td><td>${per(d.f)}</td><td>${yen(d.u)}</td></tr>`});
+$('tm').innerHTML=h;
+}
+</script></body></html>
